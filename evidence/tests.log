@@ -1,0 +1,13 @@
+test_controlled_feedback_is_separate (test_runner.RepairTests.test_controlled_feedback_is_separate) ... ok
+test_hidden_checks_not_public (test_runner.RepairTests.test_hidden_checks_not_public) ... ok
+test_invalid_candidate_fails_closed (test_runner.RepairTests.test_invalid_candidate_fails_closed) ... ok
+test_original_fault_detected (test_runner.RepairTests.test_original_fault_detected) ... ok
+test_policy_rejects_file_access (test_runner.RepairTests.test_policy_rejects_file_access) ... ok
+test_policy_rejects_import (test_runner.RepairTests.test_policy_rejects_import) ... ok
+test_repair_correctness (test_runner.RepairTests.test_repair_correctness) ... ok
+test_timeout_stops_run (test_runner.RepairTests.test_timeout_stops_run) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 3.158s
+
+OK

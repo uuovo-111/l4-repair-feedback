@@ -1,0 +1,24 @@
+{
+  "initialCalls": 1,
+  "feedbackCalls": 0,
+  "modelCalls": [
+    {
+      "label": "dev-initial",
+      "seconds": 0.4922791658900678,
+      "usage": {
+        "prompt_tokens": 283,
+        "completion_tokens": 103,
+        "total_tokens": 386,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 283
+      }
+    }
+  ]
+}

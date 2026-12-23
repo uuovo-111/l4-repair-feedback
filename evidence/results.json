@@ -1,0 +1,282 @@
+[
+  {
+    "id": "R01",
+    "split": "dev",
+    "baselineCode": "def clamp(value, lower, upper):\n    if lower > upper:\n        raise ValueError(\"lower must not exceed upper\")\n    if value < lower:\n        return lower\n    if value > upper:\n        return upper\n    return value",
+    "acceptanceFirst": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.02483595907688141
+    },
+    "finalCode": "def clamp(value, lower, upper):\n    if lower > upper:\n        raise ValueError(\"lower must not exceed upper\")\n    if value < lower:\n        return lower\n    if value > upper:\n        return upper\n    return value",
+    "acceptanceFinal": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.011972167063504457
+    },
+    "status": "delivered",
+    "stopReason": "acceptance_passed",
+    "attempts": 1,
+    "baselineHeldout": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.010545667028054595
+    },
+    "finalHeldout": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.009522291831672192
+    },
+    "baselineAcceptancePassed": true,
+    "finalSuccess": true
+  },
+  {
+    "id": "R02",
+    "split": "dev",
+    "baselineCode": "def average(values):\n    if not values:\n        return None\n    return sum(values) / len(values)",
+    "acceptanceFirst": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.01641283300705254
+    },
+    "finalCode": "def average(values):\n    if not values:\n        return None\n    return sum(values) / len(values)",
+    "acceptanceFinal": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.008927458198741078
+    },
+    "status": "delivered",
+    "stopReason": "acceptance_passed",
+    "attempts": 1,
+    "baselineHeldout": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.008450458059087396
+    },
+    "finalHeldout": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.008301999885588884
+    },
+    "baselineAcceptancePassed": true,
+    "finalSuccess": true
+  },
+  {
+    "id": "R03",
+    "split": "test",
+    "baselineCode": "def shipping(total):\n    if total < 0:\n        raise ValueError('total must be non-negative')\n    return 0 if total >= 100 else 10",
+    "acceptanceFirst": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.023449790896847844
+    },
+    "finalCode": "def shipping(total):\n    if total < 0:\n        raise ValueError('total must be non-negative')\n    return 0 if total >= 100 else 10",
+    "acceptanceFinal": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.008079624967649579
+    },
+    "status": "delivered",
+    "stopReason": "acceptance_passed",
+    "attempts": 1,
+    "baselineHeldout": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.008551666047424078
+    },
+    "finalHeldout": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.007749249925836921
+    },
+    "baselineAcceptancePassed": true,
+    "finalSuccess": true
+  },
+  {
+    "id": "R04",
+    "split": "test",
+    "baselineCode": "def discount(price, percent):\n    if price < 0 or percent < 0 or percent > 100:\n        raise ValueError('invalid price or percent')\n    return price * (1 - percent / 100)",
+    "acceptanceFirst": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.0165866669267416
+    },
+    "finalCode": "def discount(price, percent):\n    if price < 0 or percent < 0 or percent > 100:\n        raise ValueError('invalid price or percent')\n    return price * (1 - percent / 100)",
+    "acceptanceFinal": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.007645625155419111
+    },
+    "status": "delivered",
+    "stopReason": "acceptance_passed",
+    "attempts": 1,
+    "baselineHeldout": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.007800916209816933
+    },
+    "finalHeldout": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.007788332877680659
+    },
+    "baselineAcceptancePassed": true,
+    "finalSuccess": true
+  },
+  {
+    "id": "R05",
+    "split": "test",
+    "baselineCode": "def normalize_name(text):\n    return ' '.join(text.split()).lower()",
+    "acceptanceFirst": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.013116875197738409
+    },
+    "finalCode": "def normalize_name(text):\n    return ' '.join(text.split()).lower()",
+    "acceptanceFinal": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.007634625071659684
+    },
+    "status": "delivered",
+    "stopReason": "acceptance_passed",
+    "attempts": 1,
+    "baselineHeldout": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.007433457998558879
+    },
+    "finalHeldout": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.007519792066887021
+    },
+    "baselineAcceptancePassed": true,
+    "finalSuccess": true
+  },
+  {
+    "id": "R06",
+    "split": "test",
+    "baselineCode": "def paginate(items, page, size):\n    if page < 1 or size < 1:\n        raise ValueError('page and size must be positive')\n    start = (page - 1) * size\n    return items[start:start + size]",
+    "acceptanceFirst": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.010048040887340903
+    },
+    "finalCode": "def paginate(items, page, size):\n    if page < 1 or size < 1:\n        raise ValueError('page and size must be positive')\n    start = (page - 1) * size\n    return items[start:start + size]",
+    "acceptanceFinal": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.007820167113095522
+    },
+    "status": "delivered",
+    "stopReason": "acceptance_passed",
+    "attempts": 1,
+    "baselineHeldout": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.007583291037008166
+    },
+    "finalHeldout": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.00740437489002943
+    },
+    "baselineAcceptancePassed": true,
+    "finalSuccess": true
+  },
+  {
+    "id": "R07",
+    "split": "test",
+    "baselineCode": "def retry_delays(base, count, cap):\n    if base < 0 or count < 0 or cap < 0:\n        raise ValueError('arguments must be non-negative')\n    return [min(base * (2 ** i), cap) for i in range(count)]",
+    "acceptanceFirst": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.009321041870862246
+    },
+    "finalCode": "def retry_delays(base, count, cap):\n    if base < 0 or count < 0 or cap < 0:\n        raise ValueError('arguments must be non-negative')\n    return [min(base * (2 ** i), cap) for i in range(count)]",
+    "acceptanceFinal": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.007467959076166153
+    },
+    "status": "delivered",
+    "stopReason": "acceptance_passed",
+    "attempts": 1,
+    "baselineHeldout": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.007677833084017038
+    },
+    "finalHeldout": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.007741415873169899
+    },
+    "baselineAcceptancePassed": true,
+    "finalSuccess": true
+  },
+  {
+    "id": "R08",
+    "split": "test",
+    "baselineCode": "def reserve(stock, amount):\n    if not isinstance(stock, int) or isinstance(stock, bool) or not isinstance(amount, int) or isinstance(amount, bool):\n        raise ValueError('stock and amount must be integers')\n    if stock < 0 or amount < 0:\n        raise ValueError('stock and amount must be non-negative')\n    if amount > stock:\n        raise ValueError('amount exceeds stock')\n    return stock - amount",
+    "acceptanceFirst": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.008652334101498127
+    },
+    "finalCode": "def reserve(stock, amount):\n    if not isinstance(stock, int) or isinstance(stock, bool) or not isinstance(amount, int) or isinstance(amount, bool):\n        raise ValueError('stock and amount must be integers')\n    if stock < 0 or amount < 0:\n        raise ValueError('stock and amount must be non-negative')\n    if amount > stock:\n        raise ValueError('amount exceeds stock')\n    return stock - amount",
+    "acceptanceFinal": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.007482541957870126
+    },
+    "status": "delivered",
+    "stopReason": "acceptance_passed",
+    "attempts": 1,
+    "baselineHeldout": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.007724459050223231
+    },
+    "finalHeldout": {
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "seconds": 0.007510332856327295
+    },
+    "baselineAcceptancePassed": true,
+    "finalSuccess": true
+  }
+]

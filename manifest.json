@@ -1,0 +1,12 @@
+{
+  "project": "l4-repair-feedback",
+  "course": "2026秋 大语言模型与应用实践 L4",
+  "date": "2026-12-23",
+  "python": "3.14.7",
+  "provider": "DeepSeek",
+  "model": "deepseek-flash",
+  "apiDocs": "https://api-docs.deepseek.com/",
+  "dataOrigin": "synthetic teaching tasks, written before live calls",
+  "dependencies": "Python standard library only",
+  "evaluation": "held-out labels excluded from generation and selection prompts"
+}

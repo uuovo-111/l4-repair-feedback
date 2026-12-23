@@ -1,0 +1,20 @@
+[
+  {
+    "split": "dev",
+    "n": 2,
+    "baselineAcceptance": 2,
+    "baselineComplete": 2,
+    "verifiedComplete": 2,
+    "delivered": 2,
+    "attempts": 2
+  },
+  {
+    "split": "test",
+    "n": 6,
+    "baselineAcceptance": 6,
+    "baselineComplete": 6,
+    "verifiedComplete": 6,
+    "delivered": 6,
+    "attempts": 6
+  }
+]

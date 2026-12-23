@@ -1,0 +1,37 @@
+{
+  "kind": "known_original_fault_not_model_failure",
+  "id": "R03",
+  "before": {
+    "passed": false,
+    "returncode": 1,
+    "stderr": "Traceback (most recent call last):\n  File \"<sandbox>/solution.py\", line 5, in <module>\n    assert (shipping(100)) == 0, 'shipping(100)'\n           ^^^^^^^^^^^^^^^^^^^^\nAssertionError: shipping(100)\n",
+    "seconds": 0.023101041093468666
+  },
+  "code": "def shipping(total):\n    if total < 0:\n        raise ValueError(\"total must be non-negative\")\n    return 0 if total >= 100 else 10\n",
+  "after": {
+    "passed": true,
+    "returncode": 0,
+    "stderr": "",
+    "seconds": 0.024172999896109104
+  },
+  "heldout": {
+    "passed": true,
+    "returncode": 0,
+    "stderr": "",
+    "seconds": 0.017606375040486455
+  },
+  "modelUsage": {
+    "prompt_tokens": 246,
+    "completion_tokens": 44,
+    "total_tokens": 290,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 246
+  }
+}

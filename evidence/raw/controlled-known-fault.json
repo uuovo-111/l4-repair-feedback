@@ -1,0 +1,53 @@
+{
+  "label": "controlled-known-fault",
+  "modelRequested": "deepseek-flash",
+  "modelReturned": "deepseek-flash",
+  "elapsedSeconds": 0.4952754171099514,
+  "usage": {
+    "prompt_tokens": 246,
+    "completion_tokens": 44,
+    "total_tokens": 290,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 246
+  },
+  "prompt": "Repair this original broken function from the supplied spec and failing public tests. Return {\"code\":\"self-contained Python function, no imports\"}. {\"task\": {\"id\": \"R03\", \"spec\": \"实现 shipping(total)，金额>=100免运费(0)，否则10；负数抛ValueError。\", \"buggy\": \"def shipping(total):\\n    return 0 if total > 100 else 10\\n\", \"acceptance\": [[\"shipping(100)\", 0], [\"shipping(99)\", 10], [\"shipping(120)\", 0]], \"exceptionAcceptance\": \"shipping(-1)\"}, \"testFailure\": \"Traceback (most recent call last):\\n  File \\\"<sandbox>/solution.py\\\", line 5, in <module>\\n    assert (shipping(100)) == 0, 'shipping(100)'\\n           ^^^^^^^^^^^^^^^^^^^^\\nAssertionError: shipping(100)\\n\"}",
+  "response": {
+    "id": "b211a94e-8c43-4801-81d3-cda875828172",
+    "object": "chat.completion",
+    "created": 1797992857,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"code\":\"def shipping(total):\\n    if total < 0:\\n        raise ValueError(\\\"total must be non-negative\\\")\\n    return 0 if total >= 100 else 10\\n\"}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 246,
+      "completion_tokens": 44,
+      "total_tokens": 290,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 246
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  }
+}
